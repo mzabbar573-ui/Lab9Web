@@ -134,6 +134,7 @@ tetapkan.
 
 ### F. Menata Struktur Direktori
 Mengelompokkan file konfigurasi, tampilan, helper, modul, dan aset sesuai tanggung jawabnya.
+```text
 Lab9Web/
 ├── index.php
 ├── config/
@@ -158,7 +159,7 @@ Lab9Web/
     ├── css/
     ├── js/
     └── images/
-
+```
 ### G. Routing dengan Parameter URL
 Membuat sistem routing menggunakan parameter `page` dan whitelist untuk membatasi halaman yang dapat diakses.
 Menguji routing
