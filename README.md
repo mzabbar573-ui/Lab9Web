@@ -103,12 +103,16 @@ Membuat template header dan footer yang dapat digunakan bersama oleh beberapa ha
 6. Membuat style.css
 Analisis hasil
 • Bagian mana yang digunakan bersama oleh semua halaman?
+
 Bagian yang digunakan bersama oleh semua halaman adalah header.php dan footer.php. Header berisi judul dan navigasi,sedangkan footer berisi bagian penutup halaman.
 • Apa yang terjadi jika teks navigasi diubah pada header.php?
+
 Teks navigasi akan berubah pada semua halaman yang menggunakan header.php, sehingga tidak perlu mengubah satu per satu file halaman.
 • Mengapa konten halaman tidak diletakkan seluruhnya di header.php?
+
 Karena setiap halaman memiliki konten yang berbeda. Header hanya digunakan untuk bagian tampilan yang sama, sedangkan konten khusus ditulis pada file masing-masing halaman.
 • Apa manfaat menggunakan require_once dibanding menyalin kode header ke setiap halaman?
+
 require_once memungkinkan file header dipanggil dan digunakan kembali tanpa harus menyalin kode ke setiap halaman. Selain itu, mencegah file dimuat berulang kali sehingga kode lebih rapi dan mudah dikelola.
 <img width="959" height="502" alt="2  D home php" src="https://github.com/user-attachments/assets/dca9711e-283e-4178-bcf6-fcaae33d4c00" />
 <img width="959" height="499" alt="2  D about php" src="https://github.com/user-attachments/assets/f09a3e04-9685-46f0-ac13-bd9b6ffc4ce5" />
