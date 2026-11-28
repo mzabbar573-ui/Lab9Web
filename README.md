@@ -201,10 +201,15 @@ Menggabungkan modularisasi dan routing dengan aplikasi CRUD dari praktikum sebel
 
 Project ini merupakan pengembangan dari praktikum sebelumnya, yaitu aplikasi CRUD (Create, Read, Update, Delete) data barang menggunakan PHP dan MySQL. Pada praktikum ini, aplikasi dikembangkan dengan konsep modular agar kode program lebih terstruktur, mudah dikelola, dan mudah dikembangkan.
 # Teknologi yang Digunakan
+
 -PHP
+
 -MySQL / MariaDB
+
 -HTML
+
 -CSS
+
 -Apache (XAMPP)
 
 ```
@@ -244,7 +249,7 @@ project_baru_lab8/
 7. Menampilkan halaman 404 jika halaman tidak ditemukan.
 8. Menggunakan helper untuk format rupiah dan keamanan output HTML.
 
-#Cara Menjalankan Project
+# Cara Menjalankan Project
 1. Pastikan XAMPP sudah terpasang.
 2. Aktifkan Apache dan MySQL.
 3. Simpan folder project di:
@@ -281,6 +286,54 @@ Mengerjakan latihan template multi-halaman, library function, router aman, dan r
   harus menggunakan template bersama dan dapat diakses melalui router.
     • Kriteria: operasi CRUD tetap berjalan, koneksi database hanya dikelola pada satu file konfigurasi, dan tautan
       antarhalaman menggunakan routing.
+
+### L. Pertanyaan Pemahaman
+1. Jelaskan pengertian modularisasi program dan minimal tiga manfaatnya.
+
+Modularisasi program adalah teknik membagi program menjadi beberapa file kecil berdasarkan fungsi dan tanggung jawab masing-masing.
+
+Manfaat modularisasi:
+- Kode program lebih rapi dan terstruktur.
+- Memudahkan perbaikan dan pemeliharaan program.
+- Menghindari penulisan kode yang berulang.
+- Memudahkan pengembangan aplikasi.
+2. Apa perbedaan include dan require ketika file yang dipanggil tidak ditemukan?
+
+include akan menampilkan peringatan (warning), tetapi program tetap dilanjutkan. Sedangkan require akan menghasilkan error fatal sehingga program dihentikan.
+
+3. Mengapa require_once sesuai digunakan untuk memuat konfigurasi database?
+
+Karena require_once memastikan file konfigurasi database hanya dimuat satu kali dan mencegah pemanggilan file yang sama secara berulang.
+
+4. Jelaskan perbedaan parameter, argumen, dan nilai return pada function.
+- Parameter adalah variabel yang ditentukan saat membuat function.
+- Argumen adalah nilai yang dikirim ketika function dipanggil.
+- Return adalah nilai yang dikembalikan oleh function kepada bagian program yang memanggilnya.
+5. Mengapa header dan footer sebaiknya dipisahkan dari konten halaman?
+
+Agar bagian tampilan yang digunakan bersama tidak perlu ditulis berulang kali. Selain itu, setiap halaman dapat memiliki konten yang berbeda tanpa mengubah header dan footer.
+
+6. Apa fungsi index.php pada pola routing yang dipraktikkan?
+
+index.php berfungsi sebagai pintu masuk utama aplikasi dan mengatur halaman atau modul yang akan ditampilkan berdasarkan parameter URL page.
+
+7. Mengapa router sebaiknya menggunakan whitelist rute?
+
+Karena whitelist membatasi halaman yang boleh diakses sehingga pengguna tidak dapat sembarangan memanggil file yang tidak terdaftar dalam aplikasi.
+
+8. Apa risiko jika input page langsung digabungkan menjadi path file yang di-require?
+
+Dapat menimbulkan celah keamanan seperti path traversal, sehingga pengguna berpotensi mengakses atau memanggil file yang tidak seharusnya.
+
+9. Apa fungsi aturan RewriteCond dan RewriteRule pada .htaccess?
+- RewriteCond digunakan untuk menentukan kondisi apakah file atau direktori yang diminta benar-benar tersedia.
+- RewriteRule digunakan untuk mengarahkan URL ke index.php dengan parameter page sehingga URL menjadi lebih ringkas.
+10. Sebutkan bagian aplikasi CRUD yang paling tepat dipindahkan ke config, views, helpers, dan modules.
+- config: Menyimpan konfigurasi koneksi database.
+- views: Menyimpan tampilan seperti header, footer, dan dashboard.
+- helpers: Menyimpan function umum seperti validasi dan format data.
+- modules: Menyimpan fitur CRUD seperti menampilkan, menambah, mengubah, dan menghapus data.
+
 ## Pengujian
 Pengujian dilakukan untuk memastikan:
 - Template header dan footer tampil konsisten.
